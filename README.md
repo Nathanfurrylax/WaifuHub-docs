@@ -1,0 +1,1 @@
+# WaifuHub-docs
