@@ -1,0 +1,42 @@
+site_name: WaifuHub — Documentation
+site_description: Documentation technique, FAQ et Changelog
+theme:
+  name: material
+  language: fr
+  palette:
+    - scheme: slate
+      primary: black
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Passer en mode clair
+    - scheme: default
+      primary: blue grey
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Passer en mode sombre
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - tables
+
+nav:
+  - Accueil: index.md
+  - Guides:
+      - Installation & CMake: guides/installation.md
+      - Boucle de rendu SDL2: guides/boucle-rendu.md
+      - Audio & Entrées: guides/audio-inputs.md
+  - FAQ: faq.md
+  - Changelog: changelog.md
